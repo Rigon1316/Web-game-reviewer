@@ -1,0 +1,167 @@
+/* ============================================
+   VARIABLES CSS - PALETA AWSMCOLOR (Sólidos)
+   https://awsmcolor.com/ match
+   #534859 (Dark Purple/Grey)
+   #F3F4F5 (Off White)
+   #B2BFCF (Light Blue Grey)
+   #ED565D (Coral Red)
+   ============================================ */
+
+:root {
+  /* Colores principales */
+  --color-primary: #ed565d; /* Coral Red - Botones, Acciones */
+  --color-primary-hover: #d6454c; /* Más oscuro para hover */
+
+  --color-secondary: #b2bfcf; /* Azul grisáceo - Bordes, fondos secundarios */
+  --color-anchor: #534859; /* Violeta oscuro - Links, encabezados */
+
+  /* Fondos */
+  --bg-body: #f3f4f5; /* Fondo general */
+  --bg-card: #ffffff; /* Blanco puro para tarjetas */
+  --bg-header: #534859; /* Header sólido */
+  --bg-input: #ffffff;
+
+  /* Textos */
+  --text-primary: #534859; /* Color oscuro principal */
+  --text-secondary: #7a869a; /* Gris medio para subtítulos */
+  --text-light: #ffffff; /* Texto sobre fondos oscuros */
+  --text-heading: #534859;
+
+  /* Bordes y Sombras */
+  --border-color: #d1d9e6; /* Gris azulado muy claro */
+  --shadow-sm: 0 2px 4px rgba(83, 72, 89, 0.05);
+  --shadow-md: 0 4px 12px rgba(83, 72, 89, 0.08);
+  --shadow-lg: 0 8px 24px rgba(83, 72, 89, 0.12);
+
+  /* Transiciones */
+  --transition-speed: 0.2s;
+}
+
+/* ============================================
+   ESTILOS GENERALES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-body);
+  color: var(--text-primary);
+  line-height: 1.6;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+a {
+  color: var(--color-anchor);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-speed);
+}
+
+a:hover {
+  color: var(--color-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--text-heading);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+/* ============================================
+   BOTONES (Sólidos, sin gradientes)
+   ============================================ */
+
+.btn {
+  border-radius: 6px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-speed),
+    transform 0.1s;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--text-light);
+}
+
+.btn-primary:hover {
+  background-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: var(--text-primary);
+}
+
+.btn-secondary:hover {
+  background-color: #9aa9bc;
+}
+
+.btn-outline-primary {
+  background-color: transparent;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--color-primary);
+  color: var(--text-light);
+}
+
+/* ============================================
+   TARJETAS
+   ============================================ */
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-control {
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: border-color var(--transition-speed);
+}
+
+.form-control:focus {
+  border-color: var(--color-primary);
+  outline: none;
+}
+
+/* ============================================
+   ACCESIBILIDAD (Clases auxiliares)
+   ============================================ */
+body.high-contrast {
+  --bg-body: #000;
+  --text-primary: #fff;
+  --bg-card: #111;
+  --border-color: #fff;
+}
+body.grayscale {
+  filter: grayscale(100%);
+}
+body.invert {
+  filter: invert(100%);
+}

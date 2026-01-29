@@ -1,0 +1,71 @@
+/* ============================================
+   ACCESIBILIDAD AVANZADA
+   ============================================ */
+
+/* Iluminar enlaces */
+body.highlight-links a {
+  background-color: #ffeb3b !important;
+  color: #000 !important;
+  text-decoration: underline !important;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+/* Sin animaciones */
+body.no-animations *,
+body.no-animations *::before,
+body.no-animations *::after {
+  animation: none !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+/* Cursor ampliado */
+body.large-cursor,
+body.large-cursor *:hover,
+body.large-cursor *:pointer {
+  cursor:
+    url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewport="0 0 48 48" style="fill:black;stroke:white;stroke-width:2px;"><path d="M10 40L25 25L35 35L40 10L10 40Z"/></svg>'),
+    auto !important;
+}
+
+/* Monocromático */
+body.monochrome {
+  filter: grayscale(100%);
+}
+
+/* Sepia */
+body.sepia {
+  filter: sepia(100%);
+}
+
+/* Invertir */
+body.invert {
+  filter: invert(100%);
+  background-color: #fff; /* Fix for dark mode inversion */
+}
+body.invert img,
+body.invert video {
+  filter: invert(100%); /* Revert images so they look normal */
+}
+
+/* Alto Contraste (Mejorado) */
+body.high-contrast {
+  --bg-body: #000000 !important;
+  --bg-card: #000000 !important;
+  --text-primary: #ffff00 !important;
+  --text-secondary: #00ff00 !important;
+  --text-heading: #ffffff !important;
+  --color-primary: #00ffff !important;
+  --border-color: #ffffff !important;
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+body.high-contrast .card,
+body.high-contrast .btn,
+body.high-contrast .form-control {
+  border: 2px solid white !important;
+  background: black !important;
+  color: yellow !important;
+}
